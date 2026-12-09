@@ -1,4 +1,4 @@
-# Blox Knights!
+# Blox Knight!
 <br>About this Game
 <br>In Blox Knight, you play a legendary knight that was tasked by a small village to clear out a crypt with the guidance of a cleric. As you go venture through the dungeon you feel as if this isn't much of a challenge for someone of your tier, but once you <br>arrive to the final room, you realize perhaps this isn't as easy as you thought it would be...
 
